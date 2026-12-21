@@ -3,7 +3,8 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ankitt20&label=Profile%20views&color=0e75b6&style=flat" alt="ankitt20" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ankitt20&title=-Reviews&no-bg=true&theme=onedark" alt="ankitt20" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ankitt20&title=-Reviews&no-bg=true&theme=onedark" alt="ankitt20" /></a> </p> -->
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-unserori.vercel.app/?username=ankitt20&title=-Reviews&no-bg=true&theme=onedark" alt="ankitt20" /></a> </p>
 
 <h3 align="center">
   <a href="https://ankit20.vercel.app/" target="_blank" rel="noopener noreferrer">
